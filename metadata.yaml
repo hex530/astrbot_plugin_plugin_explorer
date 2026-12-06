@@ -1,0 +1,7 @@
+name: astrbot_plugin_plugin_explorer
+display_name: 智能插件探险家
+desc: 在 GitHub 上搜索 AstrBot 插件，支持 README 摘要预览与一键安装，可配置来源白名单与 Token 加速。
+version: 1.2.5
+author: 夕小柠 & 陆渊
+repo: https://github.com/hex530/astrbot_plugin_plugin_explorer
+contact: QQ 3678238280 / 插件群 720440381

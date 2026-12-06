@@ -2,8 +2,8 @@
   "admin_qq": {
     "description": "管理员 QQ",
     "type": "string",
-    "default": "1591793025",
-    "hint": "只有该用户才能命令机器人搜索、安装新插件。"
+    "default": "",
+    "hint": "只有该用户才能命令机器人搜索、安装新插件；留空则任何人都无法使用。"
   },
   "github_token": {
     "description": "GitHub 个人访问令牌 (Token)",
@@ -16,5 +16,13 @@
     "type": "int",
     "default": 200,
     "hint": "在搜索结果中展示 README 摘要的最大字数。"
+  },
+  "install_allowed_hosts": {
+    "description": "允许安装的仓库来源",
+    "type": "list",
+    "default": [
+      "github.com"
+    ],
+    "hint": "只允许从这些域名 git clone 插件，默认仅 github.com。需要装 Gitee 插件可加 gitee.com。"
   }
 }
